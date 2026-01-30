@@ -1,0 +1,85 @@
+================================================================================
+CANDIDATE EVALUATION & RANKING REPORT
+================================================================================
+
+RANK #1 - WEAK MATCH
+--------------------------------------------------------------------------------
+Name:       Sushma Bajpai
+Email:      sushmabajpai2018@gmail.com
+Phone:      +91 8448018099
+Location:   New Delhi, India
+Experience: 5 years
+Fit Score:  1/5
+
+Reasoning:
+The candidate does not demonstrate relevant experience or skills in Python development, frameworks like Django or Flask, or working with RESTful APIs, which are critical for the role. Their background appears to be more focused on data management and entry rather than software development.
+
+Strengths:
+  • Experience in data validation and quality checks
+  • Strong problem-solving skills
+  • Ability to collaborate with team members
+
+Gaps/Concerns:
+  • No experience in Python development
+  • Lack of knowledge in Python frameworks (Django, Flask)
+  • No experience with RESTful APIs or microservices architecture
+
+================================================================================
+
+RANK #2 - POOR MATCH
+--------------------------------------------------------------------------------
+Name:       Amit Shyam
+Email:      amitjha050ami@gmail.com
+Phone:      +91 8447426110
+Location:   New Delhi, India
+Experience: 4 years
+Fit Score:  0/5
+
+Reasoning:
+The candidate has no relevant experience or skills in Python development, frameworks like Django or Flask, RESTful APIs, or any of the other technical requirements outlined in the job description.
+
+Gaps/Concerns:
+  • No experience in Python development
+  • No knowledge of Python frameworks (Django, Flask)
+  • No experience with RESTful APIs or microservices architecture
+
+================================================================================
+
+RANK #3 - POOR MATCH
+--------------------------------------------------------------------------------
+Name:       NITIN PRUTHI
+Email:      nitineventsneffects@gmail.com
+Phone:      +91- 9971303816
+Location:   New Delhi, India
+Experience: 10 years
+Fit Score:  0/5
+
+Reasoning:
+The candidate's resume does not demonstrate any relevant experience or skills in Python development or related technologies. Their background is primarily in customer service and event planning, which does not align with the requirements of the Python Developer role.
+
+Gaps/Concerns:
+  • No experience in Python development or frameworks like Django or Flask
+  • Lack of experience with RESTful APIs or microservices architecture
+  • No proficiency in SQL databases or cloud platforms
+
+================================================================================
+
+RANK #4 - POOR MATCH
+--------------------------------------------------------------------------------
+Name:       Varun Kumar HN
+Email:      hnvarun100@gmail.com
+Phone:      +91 9606426090
+Location:   Chikkaballapura, Karnataka, India
+Experience: 3 years
+Fit Score:  0/5
+
+Reasoning:
+The candidate does not possess any of the required technical skills or experience related to Python development, frameworks, or relevant technologies outlined in the job description. Their background is primarily in graphic design and digital marketing, which is not aligned with the role.
+
+Gaps/Concerns:
+  • No experience in Python development
+  • No knowledge of Python frameworks like Django or Flask
+  • No experience with RESTful APIs or microservices architecture
+
+================================================================================
+
